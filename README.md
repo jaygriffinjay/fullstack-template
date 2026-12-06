@@ -1,4 +1,4 @@
-# Bootstrap Fullstack Webapp
+# Fullstack Template
 
 An opinionated Next.js starter. Clone it, delete what you don't need, start building.
 
