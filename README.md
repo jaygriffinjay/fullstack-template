@@ -11,6 +11,8 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+For a new project, set the name and description in `src/lib/site.ts`. Page titles, link previews, the social image and canonical URLs all use them. On Vercel the site's address is filled in for you.
+
 ## Stack
 
 - **Next.js 16** (App Router) + **React 19**

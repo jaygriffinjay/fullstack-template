@@ -35,6 +35,7 @@ src/
     mode-toggle.tsx # Dark/light/system toggle
     theme-provider.tsx # next-themes wrapper
   lib/
+    site.ts         # Site name, description and URL, used by all metadata
     utils.ts        # cn() utility
 ```
 
